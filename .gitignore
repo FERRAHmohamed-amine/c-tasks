@@ -1,8 +1,17 @@
 # Compiled binaries and build outputs
+addition
 division
 factoriel
 multiplication
-addition
+swap
+max_min
+prime_check
+fibonacci
+gcd_lcm
+reverse_number
+bubble_sort
+binary_search
+matrix_sum
 bin/
 *.o
 *.out
